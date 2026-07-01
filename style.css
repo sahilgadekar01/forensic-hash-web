@@ -1,0 +1,382 @@
+:root{
+    --primary:#0F4C81;
+    --primary-dark:#0a3b63;
+    --success:#2E7D32;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --border:#dce4ec;
+    --text:#243447;
+    --muted:#6b7280;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Segoe UI",sans-serif;
+    background:var(--bg);
+    color:var(--text);
+}
+
+.main-container{
+    max-width:1300px;
+    margin:auto;
+    padding:30px;
+}
+
+.main-card{
+
+    background:#fff;
+
+    border-radius:16px;
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,.08);
+
+    overflow:hidden;
+}
+
+.app-header{
+
+    padding:30px 40px;
+
+    border-bottom:1px solid var(--border);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+.header-title{
+
+    font-size:38px;
+
+    font-weight:700;
+}
+
+.header-sub{
+
+    margin-top:8px;
+
+    color:#667085;
+
+    font-size:16px;
+}
+
+.version{
+
+    background:#EEF5FF;
+
+    color:var(--primary);
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-weight:600;
+}
+
+.tab-container{
+
+    padding:25px 35px 0;
+}
+
+.nav-pills{
+
+    background:#eef2f6;
+
+    padding:6px;
+
+    border-radius:14px;
+}
+
+.nav-pills .nav-link{
+
+    color:#3d4d63;
+
+    font-weight:600;
+
+    border-radius:10px;
+
+    padding:14px;
+}
+
+.nav-pills .nav-link.active{
+
+    background:white;
+
+    color:var(--primary);
+
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.content-area{
+
+    padding:35px;
+}
+
+.section-title{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+}
+
+textarea{
+
+    resize:none;
+
+    width:100%;
+
+    min-height:180px;
+
+    border-radius:12px;
+
+    border:1px solid var(--border);
+
+    padding:18px;
+
+    font-size:17px;
+
+    outline:none;
+}
+
+textarea:focus{
+
+    border-color:var(--primary);
+}
+
+.primary-btn{
+
+    width:100%;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    margin-top:25px;
+
+    transition:.2s;
+}
+
+.primary-btn:hover{
+
+    background:var(--primary-dark);
+}
+
+.upload-box{
+
+    border:2px dashed #9bb7d3;
+
+    border-radius:14px;
+
+    padding:60px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.upload-box:hover{
+
+    background:#f6fbff;
+}
+
+.upload-icon{
+
+    font-size:60px;
+}
+
+.file-info{
+
+    margin-top:25px;
+
+    border:1px solid var(--border);
+
+    border-radius:12px;
+
+    padding:20px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+}
+
+.file-item{
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+.file-item span{
+
+    color:var(--muted);
+
+    font-size:13px;
+
+    margin-bottom:5px;
+}
+
+.progress{
+
+    height:18px;
+
+    margin-top:25px;
+
+    border-radius:50px;
+}
+
+.results{
+
+    margin-top:40px;
+
+    border-top:1px solid var(--border);
+
+    padding-top:35px;
+
+    display:none;
+}
+
+.hash-card{
+
+    margin-bottom:20px;
+}
+
+.hash-label{
+
+    font-weight:700;
+
+    margin-bottom:8px;
+}
+
+.hash-box{
+
+    display:flex;
+
+    gap:15px;
+}
+
+.hash-value{
+
+    flex:1;
+
+    background:#f8fafc;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    padding:15px;
+
+    font-family:Consolas;
+
+    word-break:break-all;
+}
+
+.copy-btn{
+
+    width:55px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:var(--success);
+
+    color:white;
+
+    font-size:20px;
+}
+
+.action-bar{
+
+    margin-top:35px;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:15px;
+}
+
+.action-btn{
+
+    height:50px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    background:white;
+
+    font-weight:600;
+}
+
+@media(max-width:768px){
+
+.file-info{
+
+grid-template-columns:1fr;
+
+}
+
+.action-bar{
+
+grid-template-columns:1fr;
+
+}
+
+.header-title{
+
+font-size:28px;
+
+}
+
+}
+
+.progress-wrap{
+    margin-top:25px;
+}
+
+.status-message{
+    margin-top:10px;
+    font-size:14px;
+    color:var(--muted);
+}
+
+.cancel-btn{
+    margin-top:14px;
+    border-color:#e4b4b4;
+    color:#a12626;
+}
+
+.cancel-btn:hover{
+    background:#fff5f5;
+}
+
+button:disabled{
+    opacity:.65;
+    cursor:not-allowed;
+}
